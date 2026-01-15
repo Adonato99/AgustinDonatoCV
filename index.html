@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mi Portafolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+  <title>Agustín Donato | Portafolio</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet" />
   <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
   <script>
     document.addEventListener('keydown', function(event) {
       if (event.key === 'Escape') {
-        let modal = document.querySelector('body > div[style*="position: fixed"]');
+        const modal = document.querySelector('.modal');
         if (modal) {
           document.body.removeChild(modal);
         }
@@ -20,24 +20,12 @@
 
     function expandImage(img) {
       if (document.querySelector('.modal')) return;
-      let modal = document.createElement('div');
+      const modal = document.createElement('div');
       modal.className = 'modal';
-      modal.style.position = 'fixed';
-      modal.style.top = '0';
-      modal.style.left = '0';
-      modal.style.width = '100%';
-      modal.style.height = '100%';
-      modal.style.backgroundColor = 'rgba(0, 0, 0, 0.8)';
-      modal.style.display = 'flex';
-      modal.style.justifyContent = 'center';
-      modal.style.alignItems = 'center';
-      modal.style.zIndex = '10000';
 
-      let imgClone = document.createElement('img');
+      const imgClone = document.createElement('img');
       imgClone.src = img.src;
-      imgClone.style.maxWidth = '90%';
-      imgClone.style.maxHeight = '90%';
-      imgClone.style.borderRadius = '10px';
+      imgClone.alt = img.alt || 'Vista ampliada de certificación';
       modal.appendChild(imgClone);
 
       modal.addEventListener('click', function () {
@@ -47,106 +35,218 @@
       document.body.appendChild(modal);
     }
   </script>
-  <style>
-    body {
-      font-family: 'Montserrat', sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #000;
-      color: #E2E8F0;
-    }
-    .background-parallax {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100vh;
-      background: url('https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/8a99cf321882a591242b11292fbda5b197fcfb99/Imagenes%20GitHub/DALL%C2%B7E%202025-03-10%2015.47.29%20-%20A%20digital%20abstract%20background%20specifically%20focused%20on%20data%20analysis%2C%20in%20black%2C%20white%2C%20and%20gray%20tones.%20The%20image%20features%20detailed%20visualizations%20such%20.webp') no-repeat center;
-      background-size: cover;
-      z-index: -1;
-      filter: blur(5px) brightness(50%);
-    }
-    .banner {
-      width: 100%;
-      max-height: 400px;
-      object-fit: cover;
-      display: block;
-      margin: 0 auto;
-    }
-    nav {
-      background: rgba(51, 51, 51, 0.9);
-      padding: 20px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      width: 100%;
-    }
-    nav ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      gap: 30px;
-      flex-wrap: wrap;
-    }
-    nav ul li a {
-      color: #FFF;
-      text-decoration: none;
-      font-size: 1.2em;
-      padding: 15px 25px;
-      background: linear-gradient(135deg, #2E2E2E, #444);
-      border-radius: 15px;
-      box-shadow: 0 6px 15px rgba(255, 255, 255, 0.2);
-      transition: all 0.3s ease-in-out;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    nav ul li a:hover {
-      background: linear-gradient(135deg, #444, #666);
-      transform: scale(1.05);
-    }
-    nav ul li a img {
-      width: 40px;
-      height: 40px;
-    }
-  </style>
 </head>
 <body>
   <div class="background-parallax"></div>
-  <img class="banner" src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/db009079a050bbea052d8515a39ba157adc3348f/Imagenes%20GitHub/Banner.png" alt="Banner">
-  <nav>
+
+  <header class="hero" id="inicio">
+    <img class="banner" src="Imagenes GitHub/Banner.png" alt="Banner personal de Agustín Donato" />
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-kicker">Data Analytics · Estrategia · Visualización</p>
+        <h1>Agustín Donato</h1>
+        <p class="hero-description">
+          Transformo datos en decisiones. Combino administración, análisis y visualización para diseñar
+          estrategias accionables que impulsan productividad y crecimiento.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Ver proyectos</a>
+          <a class="button button-secondary" href="#contacto">Contactarme</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="Imagenes GitHub/Imagen Pesonal.jpeg" alt="Foto de perfil de Agustín Donato" />
+        <div>
+          <p class="hero-card-title">Lic. en Administración · Data Analyst</p>
+          <p class="hero-card-subtitle">+5 años optimizando procesos y métricas de negocio.</p>
+          <ul class="hero-highlights">
+            <li>Dashboarding (Power BI / Tableau)</li>
+            <li>ETL & Modelado de datos</li>
+            <li>Storytelling y KPI estratégicos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
     <ul>
-      <li><a href="#sobre-mi"><img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/8a99cf321882a591242b11292fbda5b197fcfb99/Imagenes%20GitHub/Sobre%20mi.png" alt="Sobre Mí">Sobre Mí</a></li>
-      <li><a href="#certificaciones"><img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/971db27dfd25c2996b4414787526f31d9e859907/Imagenes%20GitHub/Certificaciones.png" alt="Certificaciones">Certificaciones</a></li>
-      <li><a href="#trayectoria"><img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/971db27dfd25c2996b4414787526f31d9e859907/Imagenes%20GitHub/Trayectoria.png" alt="Trayectoria">Trayectoria</a></li>
-      <li><a href="#proyectos"><img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/971db27dfd25c2996b4414787526f31d9e859907/Imagenes%20GitHub/Proyectos.png" alt="Proyectos">Proyectos</a></li>
+      <li><a href="#sobre-mi"><img src="Imagenes GitHub/Sobre mi.png" alt="Icono Sobre mí" />Sobre Mí</a></li>
+      <li><a href="#certificaciones"><img src="Imagenes GitHub/Certificaciones.png" alt="Icono Certificaciones" />Certificaciones</a></li>
+      <li><a href="#trayectoria"><img src="Imagenes GitHub/Trayectoria.png" alt="Icono Trayectoria" />Trayectoria</a></li>
+      <li><a href="#proyectos"><img src="Imagenes GitHub/Proyectos.png" alt="Icono Proyectos" />Proyectos</a></li>
+      <li><a href="#contacto"><img src="Imagenes GitHub/Proyectos.png" alt="Icono Contacto" />Contacto</a></li>
     </ul>
   </nav>
 
-  <section id="sobre-mi" style="padding: 60px; text-align: center; background: rgba(255, 255, 255, 0.05); border-radius: 15px; box-shadow: 0 6px 15px rgba(255, 255, 255, 0.15); max-width: 1000px; margin: 50px auto;">
-    <h2 style="font-size: 2.5em; color: #FFF; text-transform: uppercase; letter-spacing: 2px;">Sobre Mí</h2>
-    <div style="display: flex; flex-direction: column; align-items: center; text-align: left; gap: 20px;">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/971db27dfd25c2996b4414787526f31d9e859907/Imagenes%20GitHub/WhatsApp%20Image%202025-03-10%20at%2012.21.13.jpeg" alt="Foto de Perfil" style="width: 220px; height: 220px; border-radius: 50%; object-fit: cover; box-shadow: 0 6px 15px rgba(255, 255, 255, 0.3);">
-      <p style="font-size: 1.4em; color: #E2E8F0; max-width: 700px; line-height: 1.6;">
-        Soy Licenciado en Administración de Empresas y he encontrado en el análisis de datos una herramienta clave para transformar información en estrategias que generan crecimiento y eficiencia...
-      </p>
-    </div>
-  </section>
+  <main>
+    <section id="sobre-mi" class="section">
+      <div class="section-header">
+        <h2>Sobre mí</h2>
+        <p>Un perfil orientado a conectar datos, negocio y comunicación.</p>
+      </div>
+      <div class="about-grid">
+        <img src="Imagenes GitHub/WhatsApp Image 2025-03-10 at 12.21.13.jpeg" alt="Agustín Donato" class="about-photo" />
+        <div class="about-text">
+          <p>
+            Soy Licenciado en Administración de Empresas y encontré en el análisis de datos la forma
+            de traducir información compleja en resultados claros. Me especializo en crear tableros,
+            indicadores y reportes que permiten tomar decisiones más rápidas y efectivas.
+          </p>
+          <p>
+            Mi enfoque combina escucha activa, comprensión del negocio y diseño visual para lograr
+            presentaciones que impacten. Trabajo con equipos de distintas áreas para identificar
+            oportunidades de mejora, automatizar procesos y comunicar hallazgos de forma simple.
+          </p>
+          <div class="about-pillars">
+            <div>
+              <h3>Lo que hago</h3>
+              <ul>
+                <li>Diseño de dashboards estratégicos</li>
+                <li>Automatización de reportes</li>
+                <li>Análisis descriptivo y predictivo</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Cómo trabajo</h3>
+              <ul>
+                <li>Colaboración con stakeholders</li>
+                <li>Documentación y storytelling</li>
+                <li>Mejora continua basada en KPI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="certificaciones" style="padding: 60px; text-align: center; background: rgba(255, 255, 255, 0.05); border-radius: 15px; box-shadow: 0 6px 15px rgba(255, 255, 255, 0.15); max-width: 1000px; margin: 50px auto;">
-    <h2 style="font-size: 2.5em; color: #FFF; text-transform: uppercase; letter-spacing: 2px;">Certificaciones</h2>
-    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; padding: 20px;">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/e621fdc501c8f1cc733f6b56fa974a08cf11e99a/Imagenes%20GitHub/Cerificado%20Data%20Science_page-0001.jpg" alt="Certificado Data Science" style="width: 250px; border-radius: 10px; cursor: pointer;" onclick="expandImage(this)">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/e621fdc501c8f1cc733f6b56fa974a08cf11e99a/Imagenes%20GitHub/Data%20analytcis.jpeg" alt="Certificado Data Analytics" style="width: 250px; border-radius: 10px; cursor: pointer;" onclick="expandImage(this)">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/e621fdc501c8f1cc733f6b56fa974a08cf11e99a/Imagenes%20GitHub/UTN%20-%20Base%20Datos_page-0001.jpg" alt="Certificado Base de Datos UTN" style="width: 250px; border-radius: 10px; cursor: pointer;" onclick="expandImage(this)">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/e621fdc501c8f1cc733f6b56fa974a08cf11e99a/Imagenes%20GitHub/Tableu.jpeg" alt="Certificado Tableau" style="width: 250px; border-radius: 10px; cursor: pointer;" onclick="expandImage(this)">
-      <img src="https://raw.githubusercontent.com/Adonato99/AgustinDonatoCV/e621fdc501c8f1cc733f6b56fa974a08cf11e99a/Imagenes%20GitHub/procesamiento%20de%20datos.jpeg" alt="Certificado Procesamiento de Datos" style="width: 250px; border-radius: 10px; cursor: pointer;" onclick="expandImage(this)">
-    </div>
-  </section>
+    <section id="certificaciones" class="section section-alt">
+      <div class="section-header">
+        <h2>Certificaciones</h2>
+        <p>Formación constante para dominar herramientas y metodologías de análisis.</p>
+      </div>
+      <div class="cert-grid">
+        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
+          <img src="Imagenes GitHub/Cerificado Data Science_page-0001.jpg" alt="Certificado Data Science" />
+          <span>Data Science</span>
+        </button>
+        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
+          <img src="Imagenes GitHub/Data analytcis.jpeg" alt="Certificado Data Analytics" />
+          <span>Data Analytics</span>
+        </button>
+        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
+          <img src="Imagenes GitHub/UTN - Base Datos_page-0001.jpg" alt="Certificado Base de Datos UTN" />
+          <span>Base de Datos</span>
+        </button>
+        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
+          <img src="Imagenes GitHub/Tableu.jpeg" alt="Certificado Tableau" />
+          <span>Tableau</span>
+        </button>
+        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
+          <img src="Imagenes GitHub/procesamiento de datos.jpeg" alt="Certificado Procesamiento de Datos" />
+          <span>Procesamiento de Datos</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="trayectoria" class="section">
+      <div class="section-header">
+        <h2>Trayectoria</h2>
+        <p>Experiencia profesional enfocada en eficiencia y análisis estratégico.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card">
+          <h3>Analista de Datos · Consultoría</h3>
+          <span>2022 - Actualidad</span>
+          <p>
+            Desarrollo dashboards de performance, automatizo reportes con KPIs clave y acompaño
+            equipos en la lectura de insights para la toma de decisiones.
+          </p>
+        </article>
+        <article class="timeline-card">
+          <h3>Administración y Control de Gestión</h3>
+          <span>2019 - 2022</span>
+          <p>
+            Optimización de procesos administrativos, análisis de costos y diseño de indicadores de
+            productividad para áreas operativas.
+          </p>
+        </article>
+        <article class="timeline-card">
+          <h3>Formación académica continua</h3>
+          <span>2015 - 2019</span>
+          <p>
+            Licenciatura en Administración y certificaciones orientadas a data analytics, business intelligence
+            y visualización avanzada.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section-alt">
+      <div class="section-header">
+        <h2>Proyectos destacados</h2>
+        <p>Selección de trabajos con foco en productividad, operaciones y análisis comparativo.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="Imagenes GitHub/Control de consumo y productividad.png" alt="Dashboard de control de consumo y productividad" />
+          <div>
+            <h3>Control de consumo y productividad</h3>
+            <p>Tablero con análisis de consumo energético y eficiencia operativa, con alertas y benchmarks.</p>
+            <span class="project-tag">Power BI · KPIs</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="Imagenes GitHub/Tendencias.png" alt="Reporte de tendencias" />
+          <div>
+            <h3>Reporte de tendencias</h3>
+            <p>Visualización de tendencias temporales para anticipar demanda y ajustar la planificación.</p>
+            <span class="project-tag">Tableau · Forecast</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="Imagenes GitHub/comparacion temporal.png" alt="Comparación temporal de indicadores" />
+          <div>
+            <h3>Comparación temporal</h3>
+            <p>Comparativo anual/mensual para detectar variaciones críticas y oportunidades de mejora.</p>
+            <span class="project-tag">Data Studio · Insights</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="Imagenes GitHub/Incidentes por empresa.png" alt="Dashboard de incidentes por empresa" />
+          <div>
+            <h3>Incidentes por empresa</h3>
+            <p>Dashboard de incidentes con segmentación por cliente y severidad para priorizar recursos.</p>
+            <span class="project-tag">Data Analytics</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="section-header">
+        <h2>Contacto</h2>
+        <p>Disponible para proyectos freelance, consultoría y análisis a medida.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Hablemos</h3>
+          <p>Contame sobre tu proyecto y diseñamos una solución basada en datos.</p>
+          <a class="button button-primary" href="mailto:agustin.donato@email.com">agustin.donato@email.com</a>
+        </div>
+        <div class="contact-card">
+          <h3>Redes</h3>
+          <ul>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/agustin-donato</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Adonato99" target="_blank" rel="noreferrer">github.com/Adonato99</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Agustín Donato · Portafolio profesional</p>
+  </footer>
 </body>
-</html>
-
 </html>
