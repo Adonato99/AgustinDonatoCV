@@ -1,252 +1,332 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agustín Donato | Portafolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet" />
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-  <script>
-    document.addEventListener('keydown', function(event) {
-      if (event.key === 'Escape') {
-        const modal = document.querySelector('.modal');
-        if (modal) {
-          document.body.removeChild(modal);
-        }
-      }
-    });
-
-    function expandImage(img) {
-      if (document.querySelector('.modal')) return;
-      const modal = document.createElement('div');
-      modal.className = 'modal';
-
-      const imgClone = document.createElement('img');
-      imgClone.src = img.src;
-      imgClone.alt = img.alt || 'Vista ampliada de certificación';
-      modal.appendChild(imgClone);
-
-      modal.addEventListener('click', function () {
-        document.body.removeChild(modal);
-      });
-
-      document.body.appendChild(modal);
-    }
-  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agustin Pedro Donato | Data Analyst & BI Specialist</title>
+  <meta
+    name="description"
+    content="Portfolio profesional de Agustin Pedro Donato, especialista en Power BI, ETL, automatizacion, control de gestion y analitica de negocio."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <div class="background-parallax"></div>
+  <div class="site-background" aria-hidden="true"></div>
+  <div class="site-noise" aria-hidden="true"></div>
 
   <header class="hero" id="inicio">
-    <img class="banner" src="Imagenes GitHub/Banner.png" alt="Banner personal de Agustín Donato" />
-    <div class="hero-content">
-      <div class="hero-text">
-        <p class="hero-kicker">Data Analytics · Estrategia · Visualización</p>
-        <h1>Agustín Donato</h1>
-        <p class="hero-description">
-          Transformo datos en decisiones. Combino administración, análisis y visualización para diseñar
-          estrategias accionables que impulsan productividad y crecimiento.
+    <nav class="topbar">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark"></span>
+        <span>Agustin Donato</span>
+      </a>
+      <div class="topbar-links">
+        <a href="#sobre-mi">Perfil</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+
+    <section class="hero-panel reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Business Intelligence · Power BI · ETL · Control de gestión</p>
+        <h1>Transformo datos complejos en decisiones claras, accionables y medibles.</h1>
+        <p class="hero-text">
+          Soy Licenciado en Administración de Empresas especializado en análisis y ciencia de datos.
+          Diseño soluciones de BI, automatizo procesos, defino KPIs y construyo dashboards que ayudan
+          a mejorar operaciones, control financiero y velocidad de decisión.
         </p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos</a>
-          <a class="button button-secondary" href="#contacto">Contactarme</a>
+          <a class="button button-secondary" href="#contacto">Contactar</a>
         </div>
       </div>
-      <div class="hero-card">
-        <img src="Imagenes GitHub/Imagen Pesonal.jpeg" alt="Foto de perfil de Agustín Donato" />
-        <div>
-          <p class="hero-card-title">Lic. en Administración · Data Analyst</p>
-          <p class="hero-card-subtitle">+5 años optimizando procesos y métricas de negocio.</p>
-          <ul class="hero-highlights">
-            <li>Dashboarding (Power BI / Tableau)</li>
-            <li>ETL & Modelado de datos</li>
-            <li>Storytelling y KPI estratégicos</li>
+
+      <aside class="hero-card">
+        <img
+          src="Imagenes GitHub/Imagen Pesonal.jpeg"
+          alt="Foto de Agustin Donato"
+        >
+        <div class="hero-card-body">
+          <p class="hero-card-role">Data Analyst & BI Specialist</p>
+          <h2>Agustin Pedro Donato</h2>
+          <ul class="hero-points">
+            <li>Power BI, DAX y Power Query</li>
+            <li>ETL, APIs, SQL y automatizacion</li>
+            <li>Dashboards ejecutivos y storytelling</li>
           </ul>
         </div>
-      </div>
-    </div>
+      </aside>
+    </section>
+
+    <section class="hero-strip reveal">
+      <article>
+        <span>+5 años</span>
+        <p>optimizando procesos, reportes y toma de decisiones.</p>
+      </article>
+      <article>
+        <span>BI + negocio</span>
+        <p>una mirada que combina estrategia, analitica y ejecucion.</p>
+      </article>
+      <article>
+        <span>Argentina</span>
+        <p>Cordoba · disponible para proyectos, consultoria y equipos.</p>
+      </article>
+    </section>
   </header>
 
-  <nav class="main-nav">
-    <ul>
-      <li><a href="#sobre-mi"><img src="Imagenes GitHub/Sobre mi.png" alt="Icono Sobre mí" />Sobre Mí</a></li>
-      <li><a href="#certificaciones"><img src="Imagenes GitHub/Certificaciones.png" alt="Icono Certificaciones" />Certificaciones</a></li>
-      <li><a href="#trayectoria"><img src="Imagenes GitHub/Trayectoria.png" alt="Icono Trayectoria" />Trayectoria</a></li>
-      <li><a href="#proyectos"><img src="Imagenes GitHub/Proyectos.png" alt="Icono Proyectos" />Proyectos</a></li>
-      <li><a href="#contacto"><img src="Imagenes GitHub/Proyectos.png" alt="Icono Contacto" />Contacto</a></li>
-    </ul>
-  </nav>
-
   <main>
-    <section id="sobre-mi" class="section">
-      <div class="section-header">
-        <h2>Sobre mí</h2>
-        <p>Un perfil orientado a conectar datos, negocio y comunicación.</p>
-      </div>
-      <div class="about-grid">
-        <img src="Imagenes GitHub/WhatsApp Image 2025-03-10 at 12.21.13.jpeg" alt="Agustín Donato" class="about-photo" />
-        <div class="about-text">
-          <p>
-            Soy Licenciado en Administración de Empresas y encontré en el análisis de datos la forma
-            de traducir información compleja en resultados claros. Me especializo en crear tableros,
-            indicadores y reportes que permiten tomar decisiones más rápidas y efectivas.
-          </p>
-          <p>
-            Mi enfoque combina escucha activa, comprensión del negocio y diseño visual para lograr
-            presentaciones que impacten. Trabajo con equipos de distintas áreas para identificar
-            oportunidades de mejora, automatizar procesos y comunicar hallazgos de forma simple.
-          </p>
-          <div class="about-pillars">
-            <div>
-              <h3>Lo que hago</h3>
-              <ul>
-                <li>Diseño de dashboards estratégicos</li>
-                <li>Automatización de reportes</li>
-                <li>Análisis descriptivo y predictivo</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Cómo trabajo</h3>
-              <ul>
-                <li>Colaboración con stakeholders</li>
-                <li>Documentación y storytelling</li>
-                <li>Mejora continua basada en KPI</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="section profile-grid" id="sobre-mi">
+      <article class="panel reveal profile-main">
+        <p class="section-kicker">Perfil</p>
+        <h2>Una propuesta profesional centrada en control, claridad y resultados.</h2>
+        <p>
+          Mi perfil une formación en administración con una práctica sólida en business intelligence,
+          automatización e implementación de sistemas. Trabajo sobre la calidad del dato, la estructura
+          del proceso y la experiencia final del usuario para que cada tablero tenga utilidad real.
+        </p>
+        <p>
+          He participado en implementación de ERP y CRM, construcción de pipelines ETL, conexión con
+          APIs y bases SQL, rediseño de flujos operativos y capacitación de usuarios para impulsar BI
+          de autoservicio dentro de las organizaciones.
+        </p>
+      </article>
 
-    <section id="certificaciones" class="section section-alt">
-      <div class="section-header">
-        <h2>Certificaciones</h2>
-        <p>Formación constante para dominar herramientas y metodologías de análisis.</p>
-      </div>
-      <div class="cert-grid">
-        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
-          <img src="Imagenes GitHub/Cerificado Data Science_page-0001.jpg" alt="Certificado Data Science" />
-          <span>Data Science</span>
-        </button>
-        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
-          <img src="Imagenes GitHub/Data analytcis.jpeg" alt="Certificado Data Analytics" />
-          <span>Data Analytics</span>
-        </button>
-        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
-          <img src="Imagenes GitHub/UTN - Base Datos_page-0001.jpg" alt="Certificado Base de Datos UTN" />
-          <span>Base de Datos</span>
-        </button>
-        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
-          <img src="Imagenes GitHub/Tableu.jpeg" alt="Certificado Tableau" />
+      <aside class="panel reveal profile-side">
+        <p class="section-kicker">Especialidades</p>
+        <div class="tag-cloud">
+          <span>Power BI</span>
+          <span>DAX</span>
+          <span>Power Query</span>
+          <span>SQL</span>
+          <span>Python</span>
           <span>Tableau</span>
-        </button>
-        <button class="cert-card" type="button" onclick="expandImage(this.querySelector('img'))">
-          <img src="Imagenes GitHub/procesamiento de datos.jpeg" alt="Certificado Procesamiento de Datos" />
-          <span>Procesamiento de Datos</span>
-        </button>
+          <span>Apache NiFi</span>
+          <span>Excel VBA</span>
+          <span>Google Apps Script</span>
+          <span>ETL</span>
+          <span>APIs REST</span>
+          <span>Data Warehousing</span>
+          <span>KPIs</span>
+          <span>Storytelling</span>
+          <span>Metodologias agiles</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section impact-section">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Impacto</p>
+        <h2>Lo que aporto a cada proyecto</h2>
+      </div>
+      <div class="impact-grid">
+        <article class="panel reveal">
+          <h3>Automatizacion inteligente</h3>
+          <p>
+            Elimino tareas manuales con conexiones API, SQL, macros y flujos de integración que mejoran
+            tiempos, precisión y trazabilidad.
+          </p>
+        </article>
+        <article class="panel reveal">
+          <h3>Visión ejecutiva del dato</h3>
+          <p>
+            Traduzco operación y finanzas en dashboards claros, con indicadores útiles para liderazgo,
+            seguimiento y acción.
+          </p>
+        </article>
+        <article class="panel reveal">
+          <h3>Implementación con adopción real</h3>
+          <p>
+            No solo construyo herramientas: documento, capacito y acompaño a los usuarios para que el
+            cambio realmente quede funcionando.
+          </p>
+        </article>
       </div>
     </section>
 
-    <section id="trayectoria" class="section">
-      <div class="section-header">
-        <h2>Trayectoria</h2>
-        <p>Experiencia profesional enfocada en eficiencia y análisis estratégico.</p>
+    <section class="section timeline-section" id="experiencia">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Experiencia</p>
+        <h2>Trayectoria reciente</h2>
       </div>
       <div class="timeline">
-        <article class="timeline-card">
-          <h3>Analista de Datos · Consultoría</h3>
-          <span>2022 - Actualidad</span>
+        <article class="timeline-card reveal">
+          <div class="timeline-meta">
+            <p>Nodo Estratégico</p>
+            <span>Jun 2024 · Actualidad</span>
+          </div>
+          <h3>Control de Gestión</h3>
           <p>
-            Desarrollo dashboards de performance, automatizo reportes con KPIs clave y acompaño
-            equipos en la lectura de insights para la toma de decisiones.
+            Desarrollo dashboards en Power BI, integro múltiples fuentes, automatizo reportes, rediseño
+            flujos de incidentes, estandarizo procesos internos y acompaño decisiones estratégicas con
+            insights ad-hoc para dirección.
           </p>
         </article>
-        <article class="timeline-card">
-          <h3>Administración y Control de Gestión</h3>
-          <span>2019 - 2022</span>
+        <article class="timeline-card reveal">
+          <div class="timeline-meta">
+            <p>D&G Consultora</p>
+            <span>May 2022 · Actualidad</span>
+          </div>
+          <h3>Analista de Datos</h3>
           <p>
-            Optimización de procesos administrativos, análisis de costos y diseño de indicadores de
-            productividad para áreas operativas.
+            Creo visualizaciones en Power BI y Excel para distintos clientes, conectando SQL, APIs y
+            planillas. Optimizo reportes financieros, reduzco inconsistencias y capacito usuarios en BI.
           </p>
         </article>
-        <article class="timeline-card">
-          <h3>Formación académica continua</h3>
-          <span>2015 - 2019</span>
+        <article class="timeline-card reveal">
+          <div class="timeline-meta">
+            <p>Familia Parra</p>
+            <span>Mar 2023 · Nov 2024</span>
+          </div>
+          <h3>Analista de Datos</h3>
           <p>
-            Licenciatura en Administración y certificaciones orientadas a data analytics, business intelligence
-            y visualización avanzada.
+            Diseñé KPIs operativos y financieros para alta dirección, automatizé reportes desde bases
+            de datos, simplifiqué consolidaciones y lideré análisis especiales para proyectos estratégicos.
+          </p>
+        </article>
+        <article class="timeline-card reveal">
+          <div class="timeline-meta">
+            <p>Biosoluciones</p>
+            <span>Mar 2020 · Abr 2021</span>
+          </div>
+          <h3>Implementador BI</h3>
+          <p>
+            Implementé módulos contables, reportes operativos y control de KPIs en tiempo real, con
+            foco en conciliación, cierre financiero y soporte al usuario durante el despliegue.
           </p>
         </article>
       </div>
     </section>
 
-    <section id="proyectos" class="section section-alt">
-      <div class="section-header">
-        <h2>Proyectos destacados</h2>
-        <p>Selección de trabajos con foco en productividad, operaciones y análisis comparativo.</p>
+    <section class="section credentials-section">
+      <div class="credentials-copy reveal">
+        <p class="section-kicker">Formación</p>
+        <h2>Base académica y aprendizaje continuo orientado al negocio.</h2>
+        <ul class="credentials-list">
+          <li>Licenciatura en Administración de Empresas · Universidad Empresarial Siglo 21 · 2017–2023</li>
+          <li>Diplomatura en Gestión de Bases de Datos · UTN</li>
+          <li>Data Science · Mundos E</li>
+          <li>Data Analytics · Coderhouse</li>
+          <li>Power BI & Tableau · Coderhouse</li>
+          <li>Data Processing in Excel · Coderhouse</li>
+          <li>Advanced English · British School</li>
+        </ul>
+      </div>
+
+      <div class="cert-grid" id="certificaciones">
+        <button class="cert-card reveal" type="button" data-image="Imagenes GitHub/Cerificado Data Science_page-0001.jpg" data-alt="Certificado de Data Science">
+          <img src="Imagenes GitHub/Cerificado Data Science_page-0001.jpg" alt="Certificado de Data Science">
+          <span>Data Science</span>
+        </button>
+        <button class="cert-card reveal" type="button" data-image="Imagenes GitHub/Data analytcis.jpeg" data-alt="Certificado de Data Analytics">
+          <img src="Imagenes GitHub/Data analytcis.jpeg" alt="Certificado de Data Analytics">
+          <span>Data Analytics</span>
+        </button>
+        <button class="cert-card reveal" type="button" data-image="Imagenes GitHub/UTN - Base Datos_page-0001.jpg" data-alt="Diplomatura UTN en bases de datos">
+          <img src="Imagenes GitHub/UTN - Base Datos_page-0001.jpg" alt="Diplomatura UTN en bases de datos">
+          <span>Bases de datos</span>
+        </button>
+        <button class="cert-card reveal" type="button" data-image="Imagenes GitHub/Tableu.jpeg" data-alt="Certificado de Tableau">
+          <img src="Imagenes GitHub/Tableu.jpeg" alt="Certificado de Tableau">
+          <span>Tableau</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyectos">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Proyectos</p>
+        <h2>Visualizaciones y soluciones orientadas a operación y performance</h2>
       </div>
       <div class="projects-grid">
-        <article class="project-card">
-          <img src="Imagenes GitHub/Control de consumo y productividad.png" alt="Dashboard de control de consumo y productividad" />
-          <div>
+        <article class="project-card reveal">
+          <img src="Imagenes GitHub/Control de consumo y productividad.png" alt="Dashboard de control de consumo y productividad">
+          <div class="project-content">
+            <p class="project-kind">Dashboard ejecutivo</p>
             <h3>Control de consumo y productividad</h3>
-            <p>Tablero con análisis de consumo energético y eficiencia operativa, con alertas y benchmarks.</p>
-            <span class="project-tag">Power BI · KPIs</span>
+            <p>
+              Seguimiento de eficiencia operativa, consumo y métricas comparativas para detectar desvíos
+              y tomar decisiones con mayor rapidez.
+            </p>
+            <span class="project-tag">Power BI · KPIs · Operaciones</span>
           </div>
         </article>
-        <article class="project-card">
-          <img src="Imagenes GitHub/Tendencias.png" alt="Reporte de tendencias" />
-          <div>
-            <h3>Reporte de tendencias</h3>
-            <p>Visualización de tendencias temporales para anticipar demanda y ajustar la planificación.</p>
-            <span class="project-tag">Tableau · Forecast</span>
+        <article class="project-card reveal">
+          <img src="Imagenes GitHub/Incidentes por empresa.png" alt="Dashboard de incidentes por empresa">
+          <div class="project-content">
+            <p class="project-kind">Control y seguimiento</p>
+            <h3>Gestión de incidentes por empresa</h3>
+            <p>
+              Vista consolidada para priorizar respuestas, ordenar severidades y mejorar trazabilidad
+              en la gestión diaria de incidentes.
+            </p>
+            <span class="project-tag">Analytics · Procesos · Reporting</span>
           </div>
         </article>
-        <article class="project-card">
-          <img src="Imagenes GitHub/comparacion temporal.png" alt="Comparación temporal de indicadores" />
-          <div>
-            <h3>Comparación temporal</h3>
-            <p>Comparativo anual/mensual para detectar variaciones críticas y oportunidades de mejora.</p>
-            <span class="project-tag">Data Studio · Insights</span>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="Imagenes GitHub/Incidentes por empresa.png" alt="Dashboard de incidentes por empresa" />
-          <div>
-            <h3>Incidentes por empresa</h3>
-            <p>Dashboard de incidentes con segmentación por cliente y severidad para priorizar recursos.</p>
-            <span class="project-tag">Data Analytics</span>
+        <article class="project-card reveal">
+          <img src="Imagenes GitHub/comparacion temporal.png" alt="Comparación temporal de indicadores">
+          <div class="project-content">
+            <p class="project-kind">Analisis comparativo</p>
+            <h3>Comparación temporal de indicadores</h3>
+            <p>
+              Análisis evolutivo con foco en variaciones críticas, tendencias y oportunidades de mejora
+              para control de rendimiento.
+            </p>
+            <span class="project-tag">Insights · Variación · Tendencias</span>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="contacto" class="section">
-      <div class="section-header">
-        <h2>Contacto</h2>
-        <p>Disponible para proyectos freelance, consultoría y análisis a medida.</p>
+    <section class="section contact-section" id="contacto">
+      <div class="contact-copy reveal">
+        <p class="section-kicker">Contacto</p>
+        <h2>Busco proyectos donde el dato tenga impacto real en el negocio.</h2>
+        <p>
+          Si necesitas tableros más claros, procesos automatizados o una estructura mejor para tomar
+          decisiones, podemos conversar.
+        </p>
       </div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h3>Hablemos</h3>
-          <p>Contame sobre tu proyecto y diseñamos una solución basada en datos.</p>
-          <a class="button button-primary" href="mailto:agustin.donato@email.com">agustin.donato@email.com</a>
-        </div>
-        <div class="contact-card">
-          <h3>Redes</h3>
-          <ul>
-            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/agustin-donato</a></li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/Adonato99" target="_blank" rel="noreferrer">github.com/Adonato99</a></li>
+
+      <div class="contact-cards">
+        <article class="panel reveal contact-card">
+          <h3>Canales directos</h3>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:agustindonato9@gmail.com">agustindonato9@gmail.com</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/543512441364" target="_blank" rel="noreferrer">+54 351 244 1364</a></li>
+            <li><span>GitHub</span><a href="https://github.com/Adonato99" target="_blank" rel="noreferrer">github.com/Adonato99</a></li>
           </ul>
-        </div>
+        </article>
+
+        <article class="panel reveal contact-card">
+          <h3>Lo que puedo aportar</h3>
+          <ul class="bullet-list">
+            <li>Diseño y optimización de dashboards de gestión</li>
+            <li>Automatización de reportes y conexiones de datos</li>
+            <li>Definición de KPIs y soporte a equipos ejecutivos</li>
+            <li>Capacitación de usuarios y adopción de BI</li>
+          </ul>
+        </article>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© 2025 Agustín Donato · Portafolio profesional</p>
+    <p>Agustin Pedro Donato · Portfolio profesional</p>
   </footer>
+
+  <div class="modal" hidden>
+    <button class="modal-close" type="button" aria-label="Cerrar imagen ampliada">×</button>
+    <img class="modal-image" src="" alt="">
+  </div>
+
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
