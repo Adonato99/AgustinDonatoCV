@@ -1,0 +1,15 @@
+# Sensitive files
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Data exports and binaries unrelated to the portfolio site
+*.csv
+*.xlsx
+*.pdf
+*.class
+
+# Local work folders not intended for the website
+google-apps-script/
+
